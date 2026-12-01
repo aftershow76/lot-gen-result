@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T05:55:37+08:00",
+  "generated_at": "2026-12-01T13:04:04+08:00",
   "games": {
     "6/42": {
       "last_draw_date": "2026-11-28",
@@ -83,8 +83,8 @@
       ]
     },
     "6/45": {
-      "last_draw_date": "2026-11-27",
-      "total_draws": 827,
+      "last_draw_date": "2026-11-30",
+      "total_draws": 828,
       "files": [
         {
           "year": 2021,
@@ -119,8 +119,8 @@
         {
           "year": 2026,
           "path": "results_645_2026.csv",
-          "rows": 141,
-          "sha256": "213bb2b7503d2fb89b49669e4df7ff81b9648528fa8130872f96df637cb43295"
+          "rows": 142,
+          "sha256": "43f4da7d1649a14787638b15853e2823f2a21a60fdcff84a191556f95a675faf"
         }
       ],
       "meta_files": [
@@ -157,8 +157,8 @@
         {
           "year": 2026,
           "path": "meta_645_2026.csv",
-          "rows": 141,
-          "sha256": "78df991f47bf10466c333d942fe734bf1ee39eb6c271ced38bb2faa4c963236c"
+          "rows": 142,
+          "sha256": "b3125d2329c0b883b6b576ab1b2706d22aee35853fe3112d7e2ee011843bb187"
         }
       ]
     },
@@ -243,8 +243,8 @@
       ]
     },
     "6/55": {
-      "last_draw_date": "2026-11-28",
-      "total_draws": 825,
+      "last_draw_date": "2026-11-30",
+      "total_draws": 826,
       "files": [
         {
           "year": 2021,
@@ -279,8 +279,8 @@
         {
           "year": 2026,
           "path": "results_655_2026.csv",
-          "rows": 141,
-          "sha256": "41e9a21f7f02eb609750a3554f687e7cc13cf5247ea2a6a3afa291060baafd83"
+          "rows": 142,
+          "sha256": "5fba39acbaf6f8a7b76780168ad493bcaada0cb4926abaafd7978444281f5689"
         }
       ],
       "meta_files": [
@@ -317,8 +317,8 @@
         {
           "year": 2026,
           "path": "meta_655_2026.csv",
-          "rows": 141,
-          "sha256": "393d81aba7add09fc750604141e5053244c9ee8865a32173d8fd19063c1747ef"
+          "rows": 142,
+          "sha256": "eb319b561012dee0a74f325ef54d28e936792112f701b0f1cf7907988942d073"
         }
       ]
     },
