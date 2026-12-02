@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T13:04:04+08:00",
+  "generated_at": "2026-12-02T20:39:56+08:00",
   "games": {
     "6/42": {
-      "last_draw_date": "2026-11-28",
-      "total_draws": 822,
+      "last_draw_date": "2026-12-01",
+      "total_draws": 823,
       "files": [
         {
           "year": 2021,
@@ -39,8 +39,8 @@
         {
           "year": 2026,
           "path": "results_642_2026.csv",
-          "rows": 141,
-          "sha256": "0a5065bd8784e136e608b691ec49e8cd01816c7e472b27e7015d27a64de5f1d9"
+          "rows": 142,
+          "sha256": "ed4adb9e549883d607f55967d207f0b8e82ddd3d57ea2062ce0a1c85329d6246"
         }
       ],
       "meta_files": [
@@ -77,8 +77,8 @@
         {
           "year": 2026,
           "path": "meta_642_2026.csv",
-          "rows": 141,
-          "sha256": "d7b27876b5cb2d2e44b706903c388e36a31e3de5a51ab5d097dc126607f9a951"
+          "rows": 142,
+          "sha256": "6bd3a5c72bb35556351a667bd74920ca168219a84ab504d89d7a6cdf7ef458f6"
         }
       ]
     },
@@ -163,8 +163,8 @@
       ]
     },
     "6/49": {
-      "last_draw_date": "2026-11-29",
-      "total_draws": 825,
+      "last_draw_date": "2026-12-01",
+      "total_draws": 826,
       "files": [
         {
           "year": 2021,
@@ -199,8 +199,8 @@
         {
           "year": 2026,
           "path": "results_649_2026.csv",
-          "rows": 142,
-          "sha256": "81908ad633273c757ca7974624d84db7b5a3e7cb4befd9b80730052cd47474a2"
+          "rows": 143,
+          "sha256": "bd3a94577cf84812c0cce4011b2a45f3cff3fd9084b2f9f6da20f43e15728497"
         }
       ],
       "meta_files": [
@@ -237,8 +237,8 @@
         {
           "year": 2026,
           "path": "meta_649_2026.csv",
-          "rows": 142,
-          "sha256": "26a2c2dc128ce8e9553a6cd8bace30c9a76d80f3f6a3a558ae5fac236941bca1"
+          "rows": 143,
+          "sha256": "9bb8f86dbd089550ac57eda2c6c082834dac61bee150048c6ab340656e6d166c"
         }
       ]
     },
@@ -323,8 +323,8 @@
       ]
     },
     "6/58": {
-      "last_draw_date": "2026-11-29",
-      "total_draws": 825,
+      "last_draw_date": "2026-12-01",
+      "total_draws": 826,
       "files": [
         {
           "year": 2021,
@@ -359,8 +359,8 @@
         {
           "year": 2026,
           "path": "results_658_2026.csv",
-          "rows": 142,
-          "sha256": "045dd383e3fc7e24055c34fbc3e87d98b371b236cbbfb9c7b3da8e1e9ea4755c"
+          "rows": 143,
+          "sha256": "118fb115fb4a28d003ebf0a2daae55c801cece6ee971ee8be39f678462cc5d3c"
         }
       ],
       "meta_files": [
@@ -397,8 +397,8 @@
         {
           "year": 2026,
           "path": "meta_658_2026.csv",
-          "rows": 142,
-          "sha256": "a10c048937a2538dd06352f28999e53db0607f652bf9b4f223bb5b758965b268"
+          "rows": 143,
+          "sha256": "5d708b0cc46cad60da103e53de289ff94a637f522fb4343297f5356419ac2523"
         }
       ]
     }
