@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T00:51:47+08:00",
+  "generated_at": "2026-12-05T06:10:11+08:00",
   "games": {
     "6/42": {
       "last_draw_date": "2026-12-03",
@@ -83,8 +83,8 @@
       ]
     },
     "6/45": {
-      "last_draw_date": "2026-12-02",
-      "total_draws": 829,
+      "last_draw_date": "2026-12-04",
+      "total_draws": 830,
       "files": [
         {
           "year": 2021,
@@ -119,8 +119,8 @@
         {
           "year": 2026,
           "path": "results_645_2026.csv",
-          "rows": 143,
-          "sha256": "392afc43687b1aab4a5c36a721de1df8d786b139258175417e581c8aa9559557"
+          "rows": 144,
+          "sha256": "8ff07e16931d2fd223445e3a8b1425d195ce182da0eb4c06dba06d95fc74cc46"
         }
       ],
       "meta_files": [
@@ -157,8 +157,8 @@
         {
           "year": 2026,
           "path": "meta_645_2026.csv",
-          "rows": 143,
-          "sha256": "1a3b1bceeaea81c666ba59958e397d72a49b6428858ae776d27e1b019efcbd60"
+          "rows": 144,
+          "sha256": "f08307c681ba99ef847a56482f2b220e8b6b4b3f9f14eb6d12322cd121bbf813"
         }
       ]
     },
@@ -323,8 +323,8 @@
       ]
     },
     "6/58": {
-      "last_draw_date": "2026-12-01",
-      "total_draws": 826,
+      "last_draw_date": "2026-12-04",
+      "total_draws": 827,
       "files": [
         {
           "year": 2021,
@@ -359,8 +359,8 @@
         {
           "year": 2026,
           "path": "results_658_2026.csv",
-          "rows": 143,
-          "sha256": "118fb115fb4a28d003ebf0a2daae55c801cece6ee971ee8be39f678462cc5d3c"
+          "rows": 144,
+          "sha256": "52aff877eaa7c68ba31fe144a19ac6a6d42d455150201c11ed548ad237e860d4"
         }
       ],
       "meta_files": [
@@ -397,8 +397,8 @@
         {
           "year": 2026,
           "path": "meta_658_2026.csv",
-          "rows": 143,
-          "sha256": "5d708b0cc46cad60da103e53de289ff94a637f522fb4343297f5356419ac2523"
+          "rows": 144,
+          "sha256": "6474dec4c092a2f267d3618e23f0c6b0f71dd4c27507bdfcaec7f190b12f005d"
         }
       ]
     }
