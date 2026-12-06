@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T05:59:59+08:00",
+  "generated_at": "2026-12-07T06:03:33+08:00",
   "games": {
     "6/42": {
       "last_draw_date": "2026-12-05",
@@ -163,8 +163,8 @@
       ]
     },
     "6/49": {
-      "last_draw_date": "2026-12-03",
-      "total_draws": 827,
+      "last_draw_date": "2026-12-06",
+      "total_draws": 828,
       "files": [
         {
           "year": 2021,
@@ -199,8 +199,8 @@
         {
           "year": 2026,
           "path": "results_649_2026.csv",
-          "rows": 144,
-          "sha256": "4273559f209a3624f0f911ce9ae05aa786ca4530b37a33eb6e4aaaf1d4857a9a"
+          "rows": 145,
+          "sha256": "e1b8184e205c3b5f16420d4d04f24ada5162feb0b3ee2ff0bd9c3e719d5c1291"
         }
       ],
       "meta_files": [
@@ -237,8 +237,8 @@
         {
           "year": 2026,
           "path": "meta_649_2026.csv",
-          "rows": 144,
-          "sha256": "a4baa39d27ef07190c75eceaa46e00d9fb38d464534f335a923d226771966947"
+          "rows": 145,
+          "sha256": "e931771e5d4b2d2fcd220c43337e341406e40892a242146dc4e9e0c262d1d8cb"
         }
       ]
     },
@@ -323,8 +323,8 @@
       ]
     },
     "6/58": {
-      "last_draw_date": "2026-12-04",
-      "total_draws": 827,
+      "last_draw_date": "2026-12-06",
+      "total_draws": 828,
       "files": [
         {
           "year": 2021,
@@ -359,8 +359,8 @@
         {
           "year": 2026,
           "path": "results_658_2026.csv",
-          "rows": 144,
-          "sha256": "52aff877eaa7c68ba31fe144a19ac6a6d42d455150201c11ed548ad237e860d4"
+          "rows": 145,
+          "sha256": "066d1699ab5714390bd5d4a054d9a5a6c8e4d1963732202ff959071670f841f3"
         }
       ],
       "meta_files": [
@@ -397,8 +397,8 @@
         {
           "year": 2026,
           "path": "meta_658_2026.csv",
-          "rows": 144,
-          "sha256": "6474dec4c092a2f267d3618e23f0c6b0f71dd4c27507bdfcaec7f190b12f005d"
+          "rows": 145,
+          "sha256": "6c98848a7c1c7b796d6e6873cd082e663ae5a19ad27edb10cf568e505024e3f2"
         }
       ]
     }
