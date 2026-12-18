@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T03:18:26+08:00",
+  "generated_at": "2026-12-19T03:15:23+08:00",
   "games": {
     "6/42": {
       "last_draw_date": "2026-12-17",
@@ -83,8 +83,8 @@
       ]
     },
     "6/45": {
-      "last_draw_date": "2026-12-16",
-      "total_draws": 835,
+      "last_draw_date": "2026-12-18",
+      "total_draws": 836,
       "files": [
         {
           "year": 2021,
@@ -119,8 +119,8 @@
         {
           "year": 2026,
           "path": "results_645_2026.csv",
-          "rows": 149,
-          "sha256": "e97fc3cb93d708d6c5e23f07ba7e6e45bf47759aaa5ba0b2cde8089c3fd9baa4"
+          "rows": 150,
+          "sha256": "b1926835a2cdbf854936c5bb0a49599a5b1b9249c0eab863e181a9493a3faf38"
         }
       ],
       "meta_files": [
@@ -157,8 +157,8 @@
         {
           "year": 2026,
           "path": "meta_645_2026.csv",
-          "rows": 149,
-          "sha256": "149dc23cc8a693639eb6da1a83d5be968d832c931484fa6f0b79efdaca7f0d57"
+          "rows": 150,
+          "sha256": "40fe26493f296c2b06590f7579a2d24f9f55995c126ded9dc06a12595c1f88dd"
         }
       ]
     },
@@ -323,8 +323,8 @@
       ]
     },
     "6/58": {
-      "last_draw_date": "2026-12-15",
-      "total_draws": 832,
+      "last_draw_date": "2026-12-18",
+      "total_draws": 833,
       "files": [
         {
           "year": 2021,
@@ -359,8 +359,8 @@
         {
           "year": 2026,
           "path": "results_658_2026.csv",
-          "rows": 149,
-          "sha256": "8e45e56a19e2fdc6b83267a6b29128a2815bca50473c7e8a2232ee51d1edab8e"
+          "rows": 150,
+          "sha256": "832b120cb5d6b54c8ca854fbf1baee231bbf3bb03fe24df0f71f121b935b3fb8"
         }
       ],
       "meta_files": [
@@ -397,8 +397,8 @@
         {
           "year": 2026,
           "path": "meta_658_2026.csv",
-          "rows": 149,
-          "sha256": "0a77f8ddfecf36548848eb21935d650012aacbb24dd1fdaeef06fae744995715"
+          "rows": 150,
+          "sha256": "798e8596cf4d1b8d328e830eab2dc28ea93342eed0e1d730400220e10bec233b"
         }
       ]
     }
