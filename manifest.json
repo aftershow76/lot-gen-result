@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T04:14:14+08:00",
+  "generated_at": "2026-12-26T04:06:19+08:00",
   "games": {
     "6/42": {
       "last_draw_date": "2026-12-24",
@@ -83,8 +83,8 @@
       ]
     },
     "6/45": {
-      "last_draw_date": "2026-12-23",
-      "total_draws": 838,
+      "last_draw_date": "2026-12-25",
+      "total_draws": 839,
       "files": [
         {
           "year": 2021,
@@ -119,8 +119,8 @@
         {
           "year": 2026,
           "path": "results_645_2026.csv",
-          "rows": 152,
-          "sha256": "1a75af872a727deb35a8263a9859d5adeeb59f5b7bfb72bc032bb041022a34e6"
+          "rows": 153,
+          "sha256": "a8b69cc627a4a42a8a42db845e079c8294cbf517e87d91aa1ce02a5eb907cabc"
         }
       ],
       "meta_files": [
@@ -157,8 +157,8 @@
         {
           "year": 2026,
           "path": "meta_645_2026.csv",
-          "rows": 152,
-          "sha256": "fde401eef126843b3992043d741d1dede7988c6c46a753e4d75818f8ac1ef317"
+          "rows": 153,
+          "sha256": "b477e38cd040506fc5d66b78e426113d4ebde1b8010171b6df25d69cb902be40"
         }
       ]
     },
@@ -323,8 +323,8 @@
       ]
     },
     "6/58": {
-      "last_draw_date": "2026-12-22",
-      "total_draws": 835,
+      "last_draw_date": "2026-12-25",
+      "total_draws": 836,
       "files": [
         {
           "year": 2021,
@@ -359,8 +359,8 @@
         {
           "year": 2026,
           "path": "results_658_2026.csv",
-          "rows": 152,
-          "sha256": "35c57f969f23cdda3cbf3f3d71860b584930e8e28242dd61a8b1c36771e2c18e"
+          "rows": 153,
+          "sha256": "e8d26d4fb8d54bd32985d8faab0aca5f1b5f76ac6b04b6e49ecbdfe3a09260a9"
         }
       ],
       "meta_files": [
@@ -397,8 +397,8 @@
         {
           "year": 2026,
           "path": "meta_658_2026.csv",
-          "rows": 152,
-          "sha256": "3aa03a91c508d197e65af4256466272ff34d29e3084d36e7f7c3c18da39976eb"
+          "rows": 153,
+          "sha256": "89e5c0237e7469e362ee270b5bb1b776522d789fbc09b12c1e12f40108da0204"
         }
       ]
     }
