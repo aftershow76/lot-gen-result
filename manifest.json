@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T03:05:38+08:00",
+  "generated_at": "2026-12-28T03:08:37+08:00",
   "games": {
     "6/42": {
       "last_draw_date": "2026-12-26",
@@ -163,8 +163,8 @@
       ]
     },
     "6/49": {
-      "last_draw_date": "2026-12-24",
-      "total_draws": 836,
+      "last_draw_date": "2026-12-27",
+      "total_draws": 837,
       "files": [
         {
           "year": 2021,
@@ -199,8 +199,8 @@
         {
           "year": 2026,
           "path": "results_649_2026.csv",
-          "rows": 153,
-          "sha256": "a8adca8735318e68aa6090a18ff310fd00a8182ec0c3bc5c62ea82938d856493"
+          "rows": 154,
+          "sha256": "13986fec2c8bf20a82e374225f5c4a1ef224cb61807f3e5110b7c8939e24e8a1"
         }
       ],
       "meta_files": [
@@ -237,8 +237,8 @@
         {
           "year": 2026,
           "path": "meta_649_2026.csv",
-          "rows": 153,
-          "sha256": "23aac68d238ed2587c189e942d4bae5763db33921b4ebf021a51e1a9e6e82b81"
+          "rows": 154,
+          "sha256": "b01056020bea68afcd8fa9f8d4d41416751e08e6640c4fa7eba3556207e1936f"
         }
       ]
     },
@@ -323,8 +323,8 @@
       ]
     },
     "6/58": {
-      "last_draw_date": "2026-12-25",
-      "total_draws": 836,
+      "last_draw_date": "2026-12-27",
+      "total_draws": 837,
       "files": [
         {
           "year": 2021,
@@ -359,8 +359,8 @@
         {
           "year": 2026,
           "path": "results_658_2026.csv",
-          "rows": 153,
-          "sha256": "e8d26d4fb8d54bd32985d8faab0aca5f1b5f76ac6b04b6e49ecbdfe3a09260a9"
+          "rows": 154,
+          "sha256": "cd470649369ecffe7368ee469cb61eaa6b6ff7e83d7eedc031d775e641e29766"
         }
       ],
       "meta_files": [
@@ -397,8 +397,8 @@
         {
           "year": 2026,
           "path": "meta_658_2026.csv",
-          "rows": 153,
-          "sha256": "89e5c0237e7469e362ee270b5bb1b776522d789fbc09b12c1e12f40108da0204"
+          "rows": 154,
+          "sha256": "a018f10050e039c6a1e0cf86a29e7424453fe781b8243ca37409101c53e6ec29"
         }
       ]
     }
